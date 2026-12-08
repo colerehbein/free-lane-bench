@@ -64,6 +64,16 @@ def cc_key():
 
 
 LANES = {
+    "local-qwen9b-davidau": {
+        "model": "/Users/colerehbein/.lmstudio/models/DavidAU/Qwen3.5-9B-Defiant-Fable-GGUF/Qwen3.5-9B-The-Defiant-Fable-Uncnr-Heretic-NEO-MAX-Q4_K_M.gguf",
+        "url": "http://127.0.0.1:8099/v1/chat/completions",
+        "headers": lambda: {"Content-Type": "application/json"},
+    },
+    "local-qwen27b-heretic": {
+        "model": "/Users/colerehbein/.lmstudio/models/mradermacher/Qwen3.5-27B-uncensored-heretic-GGUF/Qwen3.5-27B-uncensored-heretic-v1.Q4_K_M.gguf",
+        "url": "http://127.0.0.1:8099/v1/chat/completions",
+        "headers": lambda: {"Content-Type": "application/json"},
+    },
     "A-ling31-commandcode": {
         "model": "inclusionai/ling-3.1-flash:free",
         "url": "https://api.commandcode.ai/provider/v1/chat/completions",
@@ -103,6 +113,10 @@ def _local_headers(spec):
         env = spec.get("bearer_env")
         if env:
             out["Authorization"] = f"Bearer {os.environ[env]}"
+        # OpenCode Go pins requests sharing this value to one upstream backend;
+        # without it every Go lane 400s with MissingSessionID.
+        if spec.get("session") == "go":
+            out["x-opencode-session"] = str(uuid.uuid4())
         return out
     return h
 

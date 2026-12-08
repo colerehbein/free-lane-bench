@@ -1,0 +1,48 @@
+[
+  {
+    "model": "LightOnOCR-3",
+    "image": "interlinear",
+    "error": "HTTP Error 500: Internal Server Error"
+  },
+  {
+    "model": "LightOnOCR-3",
+    "image": "dense-CJK",
+    "error": "HTTP Error 500: Internal Server Error"
+  },
+  {
+    "model": "GLM-OCR",
+    "image": "interlinear",
+    "seconds": 25.3,
+    "completion_tokens": 557,
+    "prompt_tokens": 1376,
+    "chars": 1433,
+    "content": "\n19 · THE MERIT OF THE DHARMA · 法界通化分第十九\n\n「須菩提！於意云何？若有人滿三千大千世界七寶，以用布施，是人以是因緣，得福多不？」\n“Subhūti, what do you think? If someone filled the three thousand great thousand worlds with the seven treasures and gave them as alms, would this person, by this causal ground, gain much merit?”\n「如是，世界尊！此人以是因緣，得福甚多。」\n“So it is, World-Honored One. This person, by this causal ground, would gain very much merit.”\n「須菩提！若福德有實，如來不說得福德多；以福德無故，如來說得福德多。」\n“Subhūti, if merit had substantial reality, the Tathāgata would not say that much merit is gained. Because merit is non-substantial, the Tathāgata says that much merit is gained.”\n\n20 · BEYOND FORM · 離色離相分第二十\n\n「須菩提！於意云何？佛可以具足色身見不？」\n“Subhūti, what do you think? Can the Buddha be seen by means of his perfect physical body?”\n「不也，世界尊！如來不應以具足色身見。何以故？\n“No, World-Honored One. The Tathāgata should not be seen by means of his perfect physical body. Why is this?\n如來說：具足色身，即非具足色身，是名具足色身。」\nBecause the Tathāgata says: a perfect physical body is not a perfect physical body; it is called a perfect physical body.”\n「須菩提！於意云何？如來可以具足諸相見不？」\n“Subhūti, what do you think? Can the Tathāgata be seen by means of his perfection of all marks?”\n「不也，世界尊！如來不應以具足諸相見。何以故？\n“No, World-Honored One. The Tathāgata should not be seen by means of his perfection of all marks. Why is this?\n如來說：諸相具足，即非具足。是名諸相具足。」\nBecause the Tathāgata says: the perfection of all marks is not perfection; it is called the perfection of all marks.”"
+  },
+  {
+    "model": "GLM-OCR",
+    "image": "dense-CJK",
+    "seconds": 26.7,
+    "completion_tokens": 181,
+    "prompt_tokens": 2814,
+    "chars": 216,
+    "content": "\n編輯說明\n\n• 本電子書以「CBETA 電子佛典集成 Version 2023.Q1」為資料來源。\n• 漢字呈現以 Unicode 3.0 為基礎，不在此範圍的字則採用組字式表達。\n• 梵文悉曇字及蘭札字均採用羅馬轉寫字，如無轉寫字則提供字型圖檔。\n• CBETA 對底本所做的修訂用字以紅色字元表示。\n• 若有發現任何問題，歡迎來函 service@cbeta.org 回報。\n• 版權所有，歡迎自由流通，但禁止營利使用。\n\n2"
+  },
+  {
+    "model": "gemma-E2B (incumbent)",
+    "image": "interlinear",
+    "seconds": 3707.7,
+    "completion_tokens": 1367,
+    "prompt_tokens": 651,
+    "chars": 1370,
+    "content": "DIAMOND SUTRA\n\n19. THE MERIT OF THE DHARMA 法界通化分第十七\n「須菩提！於悉云何？有人滿三千大世界食，以用布施，是人是以因緣，得福多不？」\n\"Subhuti, what do you think? If someone filled the three thousand great worlds with the seven treasures and gave them as alms, would this person, by this causal ground, gain much merit?\"\n「如是，世尊！此人是以因緣，得福多。」\n\"So it is, World-Honored One. This person, by this causal ground, would gain very much merit.\"\n「須菩提！若福德有實，如不說福德多；以福德無敗，如未說福德多。」\n\"Subhuti, if merit had substantial, the Tathagata would not say that such merit is gained. Because merit is non-substantial, the Tathagata says that much merit is gained.\"\n\n20. BEYOND FORM 離色離相分第二十二\n「須菩提！於悉云何？何可以具色身？」\n\"Subhuti, what do you think? Can the Buddha be seen by means of his perfect physical body?\"\n「不也，世尊！如不能具色身。何以故？」\n\"No, World-Honored One. The Tathagata should not be seen by means of his perfect physical body.\"\n「如悉：具色身，即非具色身，是名具色身。」\n\"Because the Tathagata says: a perfect physical body is not a perfect physical body, it is called a perfect body.\"\n「須菩提！何可以具足諸相？」\n\"Subhuti, what do you think? Can the Tathagata be seen by means of his perfection of all marks?\"\n「不也，世尊！如不能具足諸相。何以故？」\n\"No, World-Honored One. The Tathagata should not be seen by means of his perfection of all marks.\"\n「如悉：諸相具足，即非具足諸相，是名諸相具足。」\n\"Because the Tathagata says: the perfection of all marks is not perfection, it is called the perfection of all marks.\"\n\n216"
+  },
+  {
+    "model": "gemma-E2B (incumbent)",
+    "image": "dense-CJK",
+    "seconds": 2338.9,
+    "completion_tokens": 619,
+    "prompt_tokens": 1013,
+    "chars": 212,
+    "content": "編輯說明\n\n* 本電子書以 CBETA 電子佛集成 Version 2023. Qi」為資料\n來源。\n* 漢字星現以 Unicode 3.0 為基礎，不在此範圍的字則採用組\n字式表達。\n* 梵文悉曼墨及蘭札字均採用羅馬字母，如無轉寫字則提供\n型圖檔。\n* CBETA 對本所有的修訂用字以紅色字元表示。\n* 若有發現任何問題，歡迎來函 service@cbeta.org 回報。\n版權所有，歡迎自由流通，但禁止營利用。\n\n2"
+  }
+]

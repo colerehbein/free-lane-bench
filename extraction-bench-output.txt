@@ -1,0 +1,97 @@
+[bench] Qwen3.8-4B-uncensored...
+  126.9s | 1434 tok | 12 facts
+  --- output ---
+```json
+[
+  {
+    "fact": "Hindsight extractor runs gemma-4-E2B-it-qat-UD-Q4_K_XL on port 8095 for extraction and vision proxy target.",
+    "context": "system architecture",
+    "tags": ["model", "port", "extraction", "vision"]
+  },
+  {
+    "fact": "Hermes runtime runs on port 18434, autoloads the same gemma model from ~/.hermes/models/ (duplicate) plus LFM2.5-VL-3B.",
+    "context": "system architecture",
+    "tags": ["model", "port", "runtime", "duplicate"]
+  },
+  {
+    "fact": "Whisper-server runs for STT (speech-to-text).",
+    "context": "system architecture",
+    "tags": ["STT", "whisper"]
+  },
+  {
+    "fact": "Kokoro runs for TTS (text-to-speech).",
+    "context": "system architecture",
+    "tags": ["TTS", "kokoro"]
+  },
+  {
+    "fact": "Oblit lane on port 8090 runs gemma-4-E4B-OBLITERATED, is on-demand only (not launchd-managed), and is currently down.",
+    "context": "system architecture",
+    "tags": ["on-demand", "down", "oblit"]
+  },
+  {
+    "fact": "Vision proxy (vision_guardrail_proxy.py) routes to port 8095.",
+    "context": "system architecture",
+    "tags": ["vision", "proxy", "routing"]
+  },
+  {
+    "fact": "Inbox-sorter watches only 01-inbox and 90-sources/files/01_inbox, filing PDFs into 90-sources/files/library via gemma classification.",
+    "context": "system architecture",
+    "tags": ["inbox-sorter", "PDF", "classification"]
+  },
+  {
+    "fact": "User unified everything onto one model by emptying ~/.hermes/runtimes/llamacpp/presets.ini (backup .bak-
+
+[bench] gemma-E2B (incumbent)...
+  84.0s | 1530 tok | 8 facts
+  --- output ---
+```json
+[
+  {
+    "fact": "The hindsight extractor runs the gemma-4-E2B-it-qat-UD-Q4_K_XL model on port 8095 for extraction and vision proxy targeting.",
+    "context": "environment fact",
+    "tags": [
+      "model_architecture",
+      "extraction_pipeline",
+      "port_mapping"
+    ]
+  },
+  {
+    "fact": "The Hermes runtime on port 18434 autoloads a duplicate gemma model from the ~/.hermes/models/ directory alongside LFM2.5-VL-3B, a whisper-server for STT, and kokoro for TTS.",
+    "context": "environment fact",
+    "tags": [
+      "runtime_architecture",
+      "model_loading",
+      "audio_processing"
+    ]
+  },
+  {
+    "fact": "The vision proxy component routes requests to port 8095.",
+    "context": "environment fact",
+    "tags": [
+      "routing",
+      "vision_guardrail"
+    ]
+  },
+  {
+    "fact": "The inbox-sorter monitors only the 01-inbox and 90-sources/files/01_inbox directories and files PDFs into the library using gemma classification.",
+    "context": "workflow fact",
+    "tags": [
+      "data_ingestion",
+      "classification",
+      "file_management"
+    ]
+  },
+  {
+    "fact": "The user has configured the system to use the local-gemma-e2b provider via http://127.0.0.1:8095/v1 using the venv load_config/save_config method.",
+    "context": "user preference",
+    "tags": [
+      "configuration",
+      "provider_setup",
+      "runtime_management"
+    ]
+  },
+  {
+    "fact": "The user's objective is to obtain uncensored versions of new small models.",
+    "context
+
+saved -> /Users/colerehbein/projects/free-model-bench/extraction-bench-results.json

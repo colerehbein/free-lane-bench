@@ -1,0 +1,61 @@
+[bench] LightOnOCR-3 on interlinear...
+  ERROR: HTTP Error 500: Internal Server Error
+[bench] LightOnOCR-3 on dense-CJK...
+  ERROR: HTTP Error 500: Internal Server Error
+[bench] GLM-OCR on interlinear...
+  25.3s | 557 tok | 1433 chars
+  --- first 400 chars ---
+  
+  19 · THE MERIT OF THE DHARMA · 法界通化分第十九
+  
+  「須菩提！於意云何？若有人滿三千大千世界七寶，以用布施，是人以是因緣，得福多不？」
+  “Subhūti, what do you think? If someone filled the three thousand great thousand worlds with the seven treasures and gave them as alms, would this person, by this causal ground, gain much merit?”
+  「如是，世界尊！此人以是因緣，得福甚多。」
+  “So it is, World-Honored One. This person, by this causal ground, would gain very much merit.”
+  「須菩
+
+[bench] GLM-OCR on dense-CJK...
+  26.7s | 181 tok | 216 chars
+  --- first 400 chars ---
+  
+  編輯說明
+  
+  • 本電子書以「CBETA 電子佛典集成 Version 2023.Q1」為資料來源。
+  • 漢字呈現以 Unicode 3.0 為基礎，不在此範圍的字則採用組字式表達。
+  • 梵文悉曇字及蘭札字均採用羅馬轉寫字，如無轉寫字則提供字型圖檔。
+  • CBETA 對底本所做的修訂用字以紅色字元表示。
+  • 若有發現任何問題，歡迎來函 service@cbeta.org 回報。
+  • 版權所有，歡迎自由流通，但禁止營利使用。
+  
+  2
+
+[bench] gemma-E2B (incumbent) on interlinear...
+  3707.7s | 1367 tok | 1370 chars
+  --- first 400 chars ---
+  DIAMOND SUTRA
+  
+  19. THE MERIT OF THE DHARMA 法界通化分第十七
+  「須菩提！於悉云何？有人滿三千大世界食，以用布施，是人是以因緣，得福多不？」
+  "Subhuti, what do you think? If someone filled the three thousand great worlds with the seven treasures and gave them as alms, would this person, by this causal ground, gain much merit?"
+  「如是，世尊！此人是以因緣，得福多。」
+  "So it is, World-Honored One. This person, by this causal ground, would gain very much merit."
+  「須菩提！若福
+
+[bench] gemma-E2B (incumbent) on dense-CJK...
+  2338.9s | 619 tok | 212 chars
+  --- first 400 chars ---
+  編輯說明
+  
+  * 本電子書以 CBETA 電子佛集成 Version 2023. Qi」為資料
+  來源。
+  * 漢字星現以 Unicode 3.0 為基礎，不在此範圍的字則採用組
+  字式表達。
+  * 梵文悉曼墨及蘭札字均採用羅馬字母，如無轉寫字則提供
+  型圖檔。
+  * CBETA 對本所有的修訂用字以紅色字元表示。
+  * 若有發現任何問題，歡迎來函 service@cbeta.org 回報。
+  版權所有，歡迎自由流通，但禁止營利用。
+  
+  2
+
+saved -> /Users/colerehbein/projects/free-model-bench/vision-bench-results.json

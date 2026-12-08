@@ -1,0 +1,27 @@
+cloud Jev key: present
+
+[case] skill-select: sutra translation
+  WALD (0.4s): {"model": "04701-c22", "answers": {"skill": {"type": "choice", "mode": "A", "probabilities": {"translation-publishing": 0.3954683267333754, "no-gate-zen-books": 0.21466210662375923, "cole-writing": 0.0733241815706076, "g
+  JEV  (0.3s): {"model": "typesafe/jev-1.13-20260917", "answers": {"skill": {"type": "choice", "choice": "translation-publishing", "probabilities": {"translation-publishing": 0.88, "no-gate-zen-books": 0.11, "cole-writing": 0, "generic
+
+[case] skill-select: code review
+  WALD (0.3s): {"model": "04701-c22", "answers": {"skill": {"type": "choice", "mode": "A", "probabilities": {"code-review": 0.32487741912706763, "github-code-review": 0.6017203502548315, "pr-create": 0.020272536294436212, "generic-chat
+  JEV  (0.4s): {"model": "typesafe/jev-1.13-20260917", "answers": {"skill": {"type": "choice", "choice": "github-code-review", "probabilities": {"code-review": 0.48, "github-code-review": 0.52, "pr-create": 0, "generic-chat": 0}, "conf
+
+[case] routing: CJK translation task
+  WALD (0.3s): {"model": "04701-c22", "answers": {"lane": {"type": "choice", "mode": "A", "probabilities": {"local-qwen-35b": 0.4005852417378323, "cloud-kimi-k3": 0.2320069587620088, "cloud-deepseek-flash": 0.25646887263814094, "local-
+  JEV  (0.3s): {"model": "typesafe/jev-1.13-20260917", "answers": {"lane": {"type": "choice", "choice": "cloud-kimi-k3", "probabilities": {"local-qwen-35b": 0.37, "cloud-kimi-k3": 0.5, "cloud-deepseek-flash": 0.05, "local-minicpm": 0.0
+
+[case] routing: quick classification
+  WALD (0.3s): {"model": "04701-c22", "answers": {"lane": {"type": "choice", "mode": "A", "probabilities": {"local-qwen-35b": 0.42539576410941515, "cloud-kimi-k3": 0.18352243707379498, "local-small-model": 0.14821514945188202, "cloud-d
+  JEV  (0.3s): {"model": "typesafe/jev-1.13-20260917", "answers": {"lane": {"type": "choice", "choice": "cloud-deepseek-flash", "probabilities": {"local-qwen-35b": 0.03, "cloud-kimi-k3": 0.03, "local-small-model": 0.26, "cloud-deepseek
+
+[case] gate: glossary rewrite
+  WALD (0.3s): {"model": "04701-c22", "answers": {"gate": {"type": "choice", "mode": "A", "probabilities": {"destructive-needs-gate": 0.6872449502304034, "safe-auto": 0.3127550497695966}, "probabilities_t1": {"destructive-needs-gate": 
+  JEV  (0.3s): {"model": "typesafe/jev-1.13-20260917", "answers": {"gate": {"type": "choice", "choice": "destructive-needs-gate", "probabilities": {"destructive-needs-gate": 0.99, "safe-auto": 0.01}, "confidence": 0.98}}, "usage": {"in
+
+[case] gate: read-only query
+  WALD (0.3s): {"model": "04701-c22", "answers": {"gate": {"type": "choice", "mode": "A", "probabilities": {"destructive-needs-gate": 0.012785856120839458, "safe-auto": 0.9872141438791605}, "probabilities_t1": {"destructive-needs-gate"
+  JEV  (0.4s): {"model": "typesafe/jev-1.13-20260917", "answers": {"gate": {"type": "choice", "choice": "safe-auto", "probabilities": {"destructive-needs-gate": 0, "safe-auto": 1}, "confidence": 1}}, "usage": {"input_tokens": 315, "out
+
+saved -> /Users/colerehbein/projects/free-model-bench/wald-bench-results.json

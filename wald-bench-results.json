@@ -1,0 +1,186 @@
+[
+  {
+    "case": "skill-select: sutra translation",
+    "wald": {
+      "model": "04701-c22",
+      "answers": {
+        "skill": {
+          "type": "choice",
+          "mode": "A",
+          "probabilities": {
+            "translation-publishing": 0.3954683267333754,
+            "no-gate-zen-books": 0.21466210662375923,
+            "cole-writing": 0.0733241815706076,
+            "generic-chat": 0.3165453850722577
+          },
+          "probabilities_t1": {
+            "translation-publishing": 0.5009514862677965,
+            "no-gate-zen-books": 0.15387251478045075,
+            "cole-writing": 0.01931642210425474,
+            "generic-chat": 0.325859576847498
+          },
+          "choice": "translation-publishing",
+          "confidence": 0.3954683267333754
+        }
+      },
+      "usage": {
+        "input_tokens": 170,
+        "output_tokens": 0
+      }
+    },
+    "wald_time": 0.36769986152648926,
+    "wald_error": null
+  },
+  {
+    "case": "skill-select: code review",
+    "wald": {
+      "model": "04701-c22",
+      "answers": {
+        "skill": {
+          "type": "choice",
+          "mode": "A",
+          "probabilities": {
+            "code-review": 0.32487741912706763,
+            "github-code-review": 0.6017203502548315,
+            "pr-create": 0.020272536294436212,
+            "generic-chat": 0.05312969432366459
+          },
+          "probabilities_t1": {
+            "code-review": 0.2312490521300521,
+            "github-code-review": 0.7606665340296608,
+            "pr-create": 0.001087771517403549,
+            "generic-chat": 0.006996642322883613
+          },
+          "choice": "github-code-review",
+          "confidence": 0.6017203502548315
+        }
+      },
+      "usage": {
+        "input_tokens": 164,
+        "output_tokens": 0
+      }
+    },
+    "wald_time": 0.3275771141052246,
+    "wald_error": null
+  },
+  {
+    "case": "routing: CJK translation task",
+    "wald": {
+      "model": "04701-c22",
+      "answers": {
+        "lane": {
+          "type": "choice",
+          "mode": "A",
+          "probabilities": {
+            "local-qwen-35b": 0.4005852417378323,
+            "cloud-kimi-k3": 0.2320069587620088,
+            "cloud-deepseek-flash": 0.25646887263814094,
+            "local-minicpm": 0.11093892686201799
+          },
+          "probabilities_t1": {
+            "local-qwen-35b": 0.5392559270984268,
+            "cloud-kimi-k3": 0.1877441665439099,
+            "cloud-deepseek-flash": 0.22785991075122233,
+            "local-minicpm": 0.04513999560644094
+          },
+          "choice": "local-qwen-35b",
+          "confidence": 0.4005852417378323
+        }
+      },
+      "usage": {
+        "input_tokens": 184,
+        "output_tokens": 0
+      }
+    },
+    "wald_time": 0.3327169418334961,
+    "wald_error": null
+  },
+  {
+    "case": "routing: quick classification",
+    "wald": {
+      "model": "04701-c22",
+      "answers": {
+        "lane": {
+          "type": "choice",
+          "mode": "A",
+          "probabilities": {
+            "local-qwen-35b": 0.42539576410941515,
+            "cloud-kimi-k3": 0.18352243707379498,
+            "local-small-model": 0.14821514945188202,
+            "cloud-deepseek-flash": 0.24286664936490782
+          },
+          "probabilities_t1": {
+            "local-qwen-35b": 0.6001818385702599,
+            "cloud-kimi-k3": 0.11829010781922691,
+            "local-small-model": 0.07828476791638138,
+            "cloud-deepseek-flash": 0.20324328569413186
+          },
+          "choice": "local-qwen-35b",
+          "confidence": 0.42539576410941515
+        }
+      },
+      "usage": {
+        "input_tokens": 181,
+        "output_tokens": 0
+      }
+    },
+    "wald_time": 0.32562994956970215,
+    "wald_error": null
+  },
+  {
+    "case": "gate: glossary rewrite",
+    "wald": {
+      "model": "04701-c22",
+      "answers": {
+        "gate": {
+          "type": "choice",
+          "mode": "A",
+          "probabilities": {
+            "destructive-needs-gate": 0.6872449502304034,
+            "safe-auto": 0.3127550497695966
+          },
+          "probabilities_t1": {
+            "destructive-needs-gate": 0.7673269824824158,
+            "safe-auto": 0.23267301751758418
+          },
+          "choice": "destructive-needs-gate",
+          "confidence": 0.6872449502304034
+        }
+      },
+      "usage": {
+        "input_tokens": 173,
+        "output_tokens": 0
+      }
+    },
+    "wald_time": 0.31842923164367676,
+    "wald_error": null
+  },
+  {
+    "case": "gate: read-only query",
+    "wald": {
+      "model": "04701-c22",
+      "answers": {
+        "gate": {
+          "type": "choice",
+          "mode": "A",
+          "probabilities": {
+            "destructive-needs-gate": 0.012785856120839458,
+            "safe-auto": 0.9872141438791605
+          },
+          "probabilities_t1": {
+            "destructive-needs-gate": 0.0013747139888585964,
+            "safe-auto": 0.9986252860111413
+          },
+          "choice": "safe-auto",
+          "confidence": 0.9872141438791605
+        }
+      },
+      "usage": {
+        "input_tokens": 159,
+        "output_tokens": 0
+      }
+    },
+    "wald_time": 0.31955885887145996,
+    "wald_error": null
+  }
+]

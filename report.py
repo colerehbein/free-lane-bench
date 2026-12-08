@@ -67,7 +67,7 @@ def main():
     fam_stats = {f: {} for f in FAMILIES}
     for fam in FAMILIES:
         for ln in LANE_ORDER:
-            recs = [r for r in per_lane[ln] if r["family"] == fam]
+            recs = [r for r in per_lane.get(ln, []) if r["family"] == fam]
             if not recs:
                 continue
             calls = len(recs)
@@ -125,7 +125,7 @@ def main():
 
     out.append("\n## Reliability gate (flag >5% first-attempt non-200)\n")
     for ln in LANE_ORDER:
-        recs = per_lane[ln]
+        recs = per_lane.get(ln, [])
         if not recs:
             continue
         first_ok = sum(1 for r in recs if r["attempts"] and r["attempts"][0]["status"] == 200)
@@ -155,7 +155,7 @@ def main():
 
     out.append("\n## Graded misses (failure-mode queue; http-200 calls that failed the checker)\n")
     for ln in LANE_ORDER:
-        for r in per_lane[ln]:
+        for r in per_lane.get(ln, []):
             if r["http_status"] == 200 and not r.get("pass"):
                 out.append(f"- [{ln}] {r['item_id']} sample {r['sample']} [{r['family']}]: {r['detail']}")
                 out.append(f"  > {str(r.get('content',''))[:220]}")
